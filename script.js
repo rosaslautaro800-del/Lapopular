@@ -38,7 +38,7 @@ const camisetas = [
             "img/argp.jpg",
             "img/argp1.jpg"
         ],
-        precio: 39990,
+        precio: 42990,
         talles: ["Sin Stock"]
     },
     {
@@ -50,7 +50,7 @@ const camisetas = [
             "img/flores5.jpg"
                    ],
         precio: 49990,
-        talles: ["XL","L"]
+        talles: ["Sin Stock"]
    },
     {
         nombre: "River Aniversario 125 Años",
@@ -60,7 +60,7 @@ const camisetas = [
             "img/aniv1.jpg",
             "img/aniv.jpg"
                    ],
-        precio: 39990,
+        precio: 42990,
         talles: ["Sin Stock"]
    },
     {
@@ -71,7 +71,7 @@ const camisetas = [
             "img/arg1.jpg",
             "img/arg2.jpg"
                    ],
-        precio: 39990,
+        precio: 42990,
         talles: ["Sin Stock"]
       },
     {
@@ -82,8 +82,8 @@ const camisetas = [
             "img/barcaretro.jpg",
             "img/barcaretro1.jpg"
                    ],
-        precio: 39990,
-        talles: ["Sin Stock"]
+        precio: 42990,
+        talles: ["XL"]
       },
     {
         nombre: "Racing Titular 26/27",
@@ -93,7 +93,7 @@ const camisetas = [
             "img/racing1.jpg",
             "img/racing.jpg"  
                    ],
-        precio: 39990,
+        precio: 42990,
         talles: ["Sin Stock"]
      },
     {
@@ -109,15 +109,15 @@ const camisetas = [
     talles: ["Sin Stock"]
 },
     {
-        nombre: "River Titular 26/27",
+        nombre: "River Titular 26/27 Correa",
         categoria: "nacional",
         imagen: "img/riverrr.jpg",
         imagenes: [
             "img/riiver3.jpg",
             "img/riverrr2.jpg"    
                    ],
-        precio: 39990,
-        talles: ["Sin Stock"]
+        precio: 42990,
+        talles: ["XL"]
      },
     {
         nombre: "U.S.A Titular 26/27",
@@ -127,7 +127,7 @@ const camisetas = [
             "img/usa2.jpg",
             "img/usa1.jpg"   
                    ],
-        precio: 39990,
+        precio: 42990,
         talles: ["Sin Stock"]
    }, 
    {
@@ -138,7 +138,7 @@ const camisetas = [
             "img/liverpool.jpg",
             "img/liverpool1.jpg"   
                    ],
-        precio: 39990,
+        precio: 42990,
         talles: ["Sin Stock"]
          }  
 ];
@@ -178,7 +178,12 @@ const shorts = [
        "img/bayern1.jpg",
        "img/bayern2.jpg"
         ],
-     precio: 39990, talles: ["Sin Stock"] }
+     precio: 39990, talles: ["Sin Stock"] },
+   { nombre: "PSG Short", categoria: "shorts", imagen: "img/psg2.webp", imagenes: [
+       "img/psg1.webp",
+       "img/psg.webp"
+        ],
+    precio: 41990, talles: ["XL"] }
 ];
 
 /* ELEMENTOS HTML */
