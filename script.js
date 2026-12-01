@@ -154,11 +154,11 @@ const shorts = [
        "img/chelsea1.webp"
         ],
     precio: 41990, talles: ["XL"] },
-   { nombre: "PSG Short 7", categoria: "shorts", imagen: "img/psg2.webp", imagenes: [
+   { nombre: "PSG Short", categoria: "shorts", imagen: "img/psg2.webp", imagenes: [
        "img/psg1.webp",
        "img/psg.webp"
         ],
-    precio: 41990, talles: ["XL"] },
+    precio: 41990, talles: ["L"] },
     { nombre: "River Plate Short", categoria: "shorts", imagen: "img/river1.webp", imagenes: [
        "img/river.webp"
         ],
