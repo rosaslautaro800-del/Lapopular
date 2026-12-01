@@ -144,12 +144,31 @@ const camisetas = [
 ];
 
 const shorts = [
-    { nombre: "PSG Short 7", categoria: "shorts", imagen: "img/psg2.webp", imagenes: [
+   { nombre: "Seleccion Argentina Short", categoria: "shorts", imagen: "img/arg3.webp", imagenes: [
+       "img/arg2.webp",
+       "img/arg1.webp",
+       "img/arg.webp"
+        ],
+    precio: 41990, talles: ["XL"] },
+   { nombre: "Chelsea Short", categoria: "shorts", imagen: "img/chelsea.webp", imagenes: [
+       "img/chelsea1.webp"
+        ],
+    precio: 41990, talles: ["XL"] },
+   { nombre: "PSG Short 7", categoria: "shorts", imagen: "img/psg2.webp", imagenes: [
        "img/psg1.webp",
        "img/psg.webp"
         ],
     precio: 41990, talles: ["XL"] },
-   { nombre: "Arsenal Short 41", categoria: "shorts", imagen: "img/arse4.webp", imagenes: [
+    { nombre: "River Plate Short", categoria: "shorts", imagen: "img/river1.webp", imagenes: [
+       "img/river.webp"
+        ],
+    precio: 41990, talles: ["XL"] },
+   { nombre: "Manchester United Short", categoria: "shorts", imagen: "img/united1.webp", imagenes: [
+       "img/united.webp",
+       "img/united2.webp"
+        ],
+    precio: 41990, talles: ["XL"] },
+   { nombre: "Arsenal Short", categoria: "shorts", imagen: "img/arse4.webp", imagenes: [
        "img/arse2.webp",
        "img/arse3.webp",
         "img/arse1.webp",
@@ -161,12 +180,12 @@ const shorts = [
        "img/barca.webp"
         ],
     precio: 41990, talles: ["L"] },
-   { nombre: "Liverpool Short 10", categoria: "shorts", imagen: "img/liv.webp", imagenes: [
+   { nombre: "Liverpool Short", categoria: "shorts", imagen: "img/liv.webp", imagenes: [
        "img/liv1.webp",
        "img/liv2.webp"
         ],
     precio: 41990, talles: ["XL"] },
-   { nombre: "Boca Short 5 y Liso", categoria: "shorts", imagen: "img/boca.webp", imagenes: [
+   { nombre: "Boca Short", categoria: "shorts", imagen: "img/boca.webp", imagenes: [
        "img/boca4.webp",
        "img/boca2.webp",
       "img/boca1.webp"
