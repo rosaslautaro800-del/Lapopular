@@ -144,6 +144,34 @@ const camisetas = [
 ];
 
 const shorts = [
+    { nombre: "PSG Short 7", categoria: "shorts", imagen: "img/psg2.webp", imagenes: [
+       "img/psg1.webp",
+       "img/psg.webp"
+        ],
+    precio: 41990, talles: ["XL"] },
+   { nombre: "Arsenal Short 41", categoria: "shorts", imagen: "img/arse4.webp", imagenes: [
+       "img/arse2.webp",
+       "img/arse3.webp",
+        "img/arse1.webp",
+        "img/arse.webo"
+        ],
+    precio: 41990, talles: ["XXL"] },
+   { nombre: "Barcelona Short", categoria: "shorts", imagen: "img/barca2.webp", imagenes: [
+       "img/barca1.webp",
+       "img/barca.webp"
+        ],
+    precio: 41990, talles: ["L"] },
+   { nombre: "Liverpool Short 10", categoria: "shorts", imagen: "img/liv.webp", imagenes: [
+       "img/liv1.webp",
+       "img/liv2.webp"
+        ],
+    precio: 41990, talles: ["XL"] },
+   { nombre: "Boca Short 5 y Liso", categoria: "shorts", imagen: "img/boca.webp", imagenes: [
+       "img/boca4.webp",
+       "img/boca2.webp",
+      "img/boca1.webp"
+        ],
+    precio: 41990, talles: ["XL","XL"] },
     { nombre: "River Plate Short", categoria: "shorts", imagen: "img/shortriver.jpg", imagenes: [
        "img/shortriver3.jpg",
        "img/rivershort1.jpg",
@@ -178,12 +206,7 @@ const shorts = [
        "img/bayern1.jpg",
        "img/bayern2.jpg"
         ],
-     precio: 39990, talles: ["Sin Stock"] },
-   { nombre: "PSG Short", categoria: "shorts", imagen: "img/psg2.webp", imagenes: [
-       "img/psg1.webp",
-       "img/psg.webp"
-        ],
-    precio: 41990, talles: ["XL"] }
+     precio: 39990, talles: ["Sin Stock"] }
 ];
 
 /* ELEMENTOS HTML */
