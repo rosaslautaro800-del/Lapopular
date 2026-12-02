@@ -7,6 +7,19 @@ const numeroWhatsApp = "5492645782637";
 
 const camisetas = [
    {
+        nombre: "Boca Titular Di Lollo 26/27",
+        categoria: "nacional",
+        imagen: "img/bocaa.webp",
+        imagenes: [
+            "img/bocaa2.webp",
+            "img/boca3.webp",
+            "img/lollo.webp",
+            "img/lollo2.webp"
+                   ],
+        precio: 42990,
+        talles: ["XL"]
+      },
+   {
         nombre: "Boca Retro 2008",
         categoria: "retro",
         imagen: "img/boca073.webp",
