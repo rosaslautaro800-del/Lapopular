@@ -133,7 +133,7 @@ const camisetas = [
    {
         nombre: "River Tricolor Mangas Largas 26/27",
         categoria: "nacional",
-        imagen: "img/trilarga3.web",
+        imagen: "img/trilarga3.webp",
         imagenes: [
             "img/trilarga2.webp",
             "img/tri2.webp",
