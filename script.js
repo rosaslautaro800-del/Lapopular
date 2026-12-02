@@ -6,17 +6,165 @@
 const numeroWhatsApp = "5492645782637";
 
 const camisetas = [
+   {
+        nombre: "Boca Retro 2008",
+        categoria: "retro",
+        imagen: "img/boca073.webp",
+        imagenes: [
+            "img/boca072.webp",
+            "img/boca071.webp"
+                   ],
+        precio: 42990,
+        talles: ["XL"]
+      },
+   {
+        nombre: "Boca Aniversario 2001",
+        categoria: "nacional",
+        imagen: "img/bocaan2.webp",
+        imagenes: [
+            "img/bocaan1.webp",
+            "img/bocaan.webp"
+                   ],
+        precio: 42990,
+        talles: ["XL"]
+      },
+   {
+        nombre: "Manchester City Alternativa 26/27",
+        categoria: "europa",
+        imagen: "img/city.webp",
+        imagenes: [
+            "img/city4.webp",
+            "img/city3.webp",
+            "img/city1.webp"
+                   ],
+        precio: 42990,
+        talles: ["XL"]
+      },
+   {
+        nombre: "Real Madrird Retro 2006",
+        categoria: "retro",
+        imagen: "img/madrid4.webp",
+        imagenes: [
+            "img/madrid3.webp",
+            "img/madrid2.webp",
+            "img/madrid1.webp",
+            "img/madrid.webp",
+            "img/madrid6.webp"
+                   ],
+        precio: 42990,
+        talles: ["XL"]
+      },
+   {
+        nombre: "Barcelona Retro 2014",
+        categoria: "retro",
+        imagen: "img/ney2.webp",
+        imagenes: [
+            "img/ney.webp",
+            "img/ney1.webp",
+            "img/ney6.webp",
+            "img/ney5.webp"
+                   ],
+        precio: 49990,
+        talles: ["L"]
+      },
+   {
+        nombre: "River Retro 2006",
+        categoria: "retro",
+        imagen: "img/riretro3.webp",
+        imagenes: [
+            "img/riretro1.webp",
+            "img/riretro.webp",
+            "img/riretro5.webp"
+                   ],
+        precio: 42990,
+        talles: ["L"]
+      },
+   {
+        nombre: "Juventus 2014",
+        categoria: "retro",
+        imagen: "img/juve6.webp",
+        imagenes: [
+            "img/juve5.webp",
+            "img/juve4.webp",
+            "img/juve3.webp",
+            "img/juve2.webp",
+            "img/juve1.webp"
+                   ],
+        precio: 42990,
+        talles: ["XL"]
+      },
+   {
+        nombre: "River Tricolor 26/27",
+        categoria: "nacional",
+        imagen: "img/tri3.webp",
+        imagenes: [
+            "img/tri2.webp",
+            "img/tri1.webp",
+            "img/tri.webp"
+                   ],
+        precio: 42990,
+        talles: ["XL"]
+      },
+   {
+        nombre: "Como 1907 Titular Nico Paz",
+        categoria: "europa",
+        imagen: "img/como.webp",
+        imagenes: [
+            "img/como4.webp",
+            "img/como3.webp",
+            "img/como2.webp"
+                   ],
+        precio: 42990,
+        talles: ["XL"]
+      },
+   {
+        nombre: "River Tricolor Mangas Largas 26/27",
+        categoria: "nacional",
+        imagen: "img/trilarga3.web",
+        imagenes: [
+            "img/trilarga2.webp",
+            "img/tri2.webp",
+            "img/trilarga.webp"
+                   ],
+        precio: 49990,
+        talles: ["XL"]
+      },
+   {
+        nombre: "Liverpool Mangas Largas Suplente 26/27",
+        categoria: "Europa",
+        imagen: "img/mac.webp",
+        imagenes: [
+            "img/liv3.webp",
+            "img/liv5.webp",
+            "img/liv4.webp",
+            "img/mac1.webp",
+            "img/mac2.webp"
+                   ],
+        precio: 49990,
+        talles: ["XL"]
+      },
     {
-        nombre: "Bayern Munchen Suplente 26/27 Olise",
+        nombre: "Barcelona Retro 26/27",
+        categoria: "retro",
+        imagen: "img/barcaretro2.jpg",
+        imagenes: [
+            "img/barcaretro.jpg",
+            "img/barcaretro1.jpg"
+                   ],
+        precio: 42990,
+        talles: ["XL"]
+      },
+    {
+        nombre: "Bayern Munchen Suplente 26/27",
         categoria: "europa",
         imagen: "img/bayer.jpg",
         imagenes: [
             "img/bayer1.jpg",
             "img/bayer2.jpg",
-            "img/bayer3.jpg"
+            "img/bay.webp"
         ],
         precio: 49990,
-        talles: ["Sin Stock"]
+        talles: ["XL"]
     },
     {
         nombre: "Boca Titular Manga Largas Paredes 26/27",
@@ -74,17 +222,7 @@ const camisetas = [
         precio: 42990,
         talles: ["Sin Stock"]
       },
-    {
-        nombre: "Barcelona Retro 26/27",
-        categoria: "retro",
-        imagen: "img/barcaretro2.jpg",
-        imagenes: [
-            "img/barcaretro.jpg",
-            "img/barcaretro1.jpg"
-                   ],
-        precio: 42990,
-        talles: ["XL"]
-      },
+   
     {
         nombre: "Racing Titular 26/27",
         categoria: "nacional",
@@ -114,7 +252,7 @@ const camisetas = [
         imagen: "img/riverrr.jpg",
         imagenes: [
             "img/riiver3.jpg",
-            "img/riverrr2.jpg"    
+            "img/riv3.webp"    
                    ],
         precio: 42990,
         talles: ["XL"]
