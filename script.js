@@ -335,7 +335,7 @@ const shorts = [
        "img/liv1.webp",
        "img/liv2.webp"
         ],
-    precio: 41990, talles: ["XL"] },
+    precio: 41990, talles: ["Sin stock"] },
    { nombre: "Boca Short", categoria: "shorts", imagen: "img/boca.webp", imagenes: [
        "img/boca4.webp",
        "img/boca2.webp",
